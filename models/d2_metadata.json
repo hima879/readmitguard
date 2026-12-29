@@ -1,0 +1,22 @@
+{
+  "model": "HistGradientBoostingClassifier + CalibratedClassifierCV(isotonic, cv=3)",
+  "val_auc_raw_hgb": 0.6444,
+  "val_auc_calibrated": 0.6484,
+  "val_brier_raw": 0.0995,
+  "val_brier_calibrated": 0.0993,
+  "threshold_f1_optimal": 0.14,
+  "f1_at_f1_optimal": 0.2678,
+  "precision_at_f1_optimal": 0.2048,
+  "recall_at_f1_optimal": 0.3868,
+  "threshold_recall60": 0.11,
+  "f1_at_recall60": 0.266,
+  "precision_at_recall60": 0.1704,
+  "recall_at_recall60": 0.6063,
+  "chosen_threshold": 0.11,
+  "split_sizes": {
+    "train": 69519,
+    "val": 14911,
+    "test": 14913
+  },
+  "n_features": 2239
+}
